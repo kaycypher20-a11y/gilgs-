@@ -1,0 +1,17 @@
+
+# Firebase private credentials
+serviceAccountKey.json
+**/serviceAccountKey.json
+*.pem
+*.key
+
+# Firestore backup files
+firestore-backup-*.json
+**/firestore-backup-*.json
+
+# Node.js dependencies
+node_modules/
+**/node_modules/
+
+# Local backup folders
+Pharmacy_POS_Backup_Before_Cloudflare/
